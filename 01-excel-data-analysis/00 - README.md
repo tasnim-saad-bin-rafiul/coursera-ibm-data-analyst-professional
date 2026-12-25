@@ -12,7 +12,8 @@ Acting as a Junior Data Analyst for a local government fleet department, I clean
 2. **Data Analysis & Pivot Tables:** Built summary calculations and Pivot Tables to evaluate fleet counts, department allocations, and readiness status.
 
 ## Worksheet Previews
-![Cleaned Data and Calculation](cleaned-data-and-calculation.png)
-![Pivot_Table_1](Pivot_Table_1.png)
-![Pivot Table 2](pivot-table-2.png)
-![Pivot Table 3](pivot-table-3.png)
+
+![Cleaned Data and Calculation](03%20-%20Cleaned_data_and_Calculation.png)
+![Pivot Table 1](04%20-%20Pivot_Table_1.png)
+![Pivot Table 2](05%20-%20Pivot_Table_2.png)
+![Pivot Table 3](06%20-%20Pivot_Table_3.png)
