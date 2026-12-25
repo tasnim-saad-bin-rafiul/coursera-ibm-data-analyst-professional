@@ -28,5 +28,14 @@ Acting as a data analyst for **SwiftAuto Traders**, I analyzed car sales, profit
 
 ## Visual Previews
 
-![Sales_By_Model](part-2b-looker-studio/Sales_By_Model.png)
-![Recalls_By_System](part-2b-looker-studio/Recalls_By_System.png)
+### Part 1 — Excel Visualizations
+
+![Quantity Sold by Dealer ID](03%20-%20Quantity_Sold_by_Dealer_ID.png)
+![Profit by Date and Model](04%20-%20Profit_by_Date_and_Model.png)
+![Profit by Year and Dealer ID](05%20-%20Profit_by_Year_and_Dealer_ID.png)
+![Sum of Profits for Hudson by Dealer ID](06%20-%20Sum_of_Profits_for_Hudson_by_Dealer_ID.png)
+
+### Part 2b — Looker Studio Dashboard
+
+![Sales Dashboard Overview](13%20-%20Sales_Dashboard_Overview.png)
+![Service Dashboard Recalls and Sentiment](14%20-%20Service_Dashboard_Recalls_Sentiment.png)
