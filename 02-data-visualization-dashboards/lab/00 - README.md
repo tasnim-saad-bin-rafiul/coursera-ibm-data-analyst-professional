@@ -19,9 +19,9 @@ This hands-on lab focuses on building multi-page, interactive reports in Google 
 
 ## Visual Previews
 
-![Gender Quantity Bar](Gender_Quantity_Bar.png)
-![City Revenue Combo](City_Revenue_Combo.png)
-![Maps and Heatmap](Maps_and_Heatmap.png)
-![Province Revenue Word Cloud](Province_Revenue_Word_Cloud.png)
-![Loyalty Scatter Bubble](Loyalty_Scatter_Bubble.png)
-![Treemap](Treemap.png)
+![Gender Quantity Bar](04%20-%20Gender_Quantity_Bar.png)
+![City Revenue Combo](05%20-%20City_Revenue_Combo.png)
+![Maps and Heatmap](06%20-%20Maps_and_Heatmap.png)
+![Province Revenue Word Cloud](07%20-%20Province_Revenue_word_Cloud.png)
+![Loyalty Scatter Bubble](08%20-%20Loyalty_Scatter_Bubble.png)
+![Treemap](09%20-%20Treemap.png)
